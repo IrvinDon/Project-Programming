@@ -42,3 +42,25 @@ with workspace("Project-Programming"):
         includedirs(["../regles/include"])
         links(["regles"])
         dependson(["regles"])
+        with project("Ecran"):
+            windowedapp()
+            language("C++")
+            cppdialect("C++17")
+            files(["ecran/src/**.cpp", "regles/src/**.cpp"])
+            includedirs(["regles/include"])
+            usenkcanvas()
+
+       with project("Ecran"):
+           windowedapp()
+           language("C++")
+           cppdialect("C++17")
+           files(["ecran/src/**.cpp", "regles/src/**.cpp"])
+           includedirs(["regles/include"])
+           usenkcanvas()
+
+       with project("Tests"):
+           consoleapp()
+           language("C++")
+           cppdialect("C++17")
+           files(["tests/**.cpp", "regles/src/**.cpp"])
+           includedirs(["regles/include"])
