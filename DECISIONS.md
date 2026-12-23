@@ -12,3 +12,10 @@
 * **Option B :** Définir une zone sûre rectangulaire ou circulaire centrée sur la cour dont le rayon/les bordures se réduisent progressivement à intervalle régulier jusqu'à la sonnerie de la cloche, repoussant ou pénalisant les élèves restés à l'extérieur.
 * **Choix :** **Option B** ??.
 * **Raison :**
+* 
+-- Semaine 3 - mise en place du probleme de sur la victoire assure 
+* **probleme :** un camp gagne toujours 
+* **Option A :** le chasseur reste un peu plus rapide, mais les proie tournent mieux et dispose de passages etroits qu'ils ne peuvent emprunter.
+* **Option B :** le jeux ajuste la vitesse en cours de parti, les chasseurs accelere s'ils sont trop loin et ralenti s'ils sont prets des proies.
+* **choix :** Option A.
+* **raison :** les regles restent claires et constantes, et c'est l'habilite du joueur qui fait la difference. 
