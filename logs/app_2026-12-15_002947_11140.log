@@ -1,0 +1,18 @@
+[2026-12-15 00:46:32.753] [INF] [default] [: in ] -> [jenga] lance : jenga info --jenga-file "C:/Users/HP/jeu/Project-Programming/Project-Programming.jenga"
+[2026-12-15 00:46:32.936] [INF] [default] [: in ] -> [jenga] IMPOSSIBLE DE LANCER : jenga info --jenga-file "C:/Users/HP/jeu/Project-Programming/Project-Programming.jenga"
+[2026-12-15 00:46:34.770] [INF] [default] [: in ] -> [jenga] info : 58 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-15 00:49:40.750] [INF] [default] [: in ] -> [jenga] lance : jenga info --jenga-file "C:/Users/HP/jeu/Project-Programming/Project-Programming.jenga"
+[2026-12-15 00:49:41.701] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-15 00:49:55.902] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/HP/jeu/Project-Programming
+[2026-12-15 00:53:31.884] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.86 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-15 00:53:48.416] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-15 00:53:48.468] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/HP/jeu/Project-Programming
+[2026-12-15 00:53:56.902] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.3 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-15 00:56:00.952] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2017.31 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-15 00:57:45.302] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 1396 image(s) (101199 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-15 01:30:54.896] [INF] [default] [NkEditorShell.cpp:227 in NkGelBilanSession] -> [gel] NKCode - IDE (Jenga) : 6 episode(s) signale(s) ; pire masquage continu de la session 2671 image(s) (45290 ms), porte(s) A(appModal)+C(menu ctx shell)+R(saisie reservee)
+[2026-12-15 01:30:54.897] [INF] [default] [NkEditorShell.cpp:1361 in Run] -> [entree] NKCode - IDE (Jenga) : 3 transition(s) de bouton arrivee(s) entre deux images et rendue(s) a l'image suivante (aucune perdue)
+[2026-12-15 01:30:54.897] [INF] [default] [NkEditorShell.cpp:1368 in Run] -> [repos] NKCode - IDE (Jenga) : 38915 image(s) a pleine cadence, 27242 image(s) de repos en 3665.69 s
+[2026-12-15 01:30:55.149] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-15 01:30:55.195] [INF] [default] [NkDX11Context.cpp:363 in Shutdown] -> [NkDX11] Shutdown OK
+
