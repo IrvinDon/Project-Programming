@@ -26,3 +26,13 @@ void Proie::recupererSouffle(float quantite) {
 void Proie::etretouchee() {
     camp = Camp::Chasseur;
 }
+float Proie::getSouffleMax() const { return souffleMax; }
+
+void Proie::restaurer(float nouveauX, float nouveauY, float nouveauMax, float nouveauSouffle, Camp nouveauCamp)
+{
+    x = nouveauX;
+    y = nouveauY;
+    souffleMax = nouveauMax;
+    souffle = nouveauSouffle;
+    camp = nouveauCamp;
+}

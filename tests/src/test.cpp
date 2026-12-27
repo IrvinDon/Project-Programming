@@ -1,5 +1,7 @@
 #include <cstdio>
 #include "proie.h"
+#include <fstream>
+#include "sauvegarde.h"
 
 static int erreurs = 0;
 
@@ -37,6 +39,14 @@ int main() {
 
     p.etretouchee();
     verifier(10, p.getCamp() == Camp::Chasseur,       "touchee : devient chasseur");
+    Cour c(100.f, 50.f, 20.f);
+    verifier(11, c.contient(50.f, 25.f), "un point central est dans la cour");
+    c.retrecir(10.f);
+    verifier(12, !c.contient(5.f, 25.f), "apres retrecissement, le bord a avance");
+    verifier(13, c.getLargeur() < 100.f, "la largeur a diminue");
+    for (int i = 0; i < 100; ++i) c.retrecir(10.f);
+    verifier(14, c.getLargeur() >= 20.f && c.getHauteur() >= 20.f, "la cour ne passe jamais sous la taille minimale");
+    verifier(15, c.ecart(0.f, 0.f, 0.f) > 0.f, "un point dehors a un ecart positif");
 
     std::printf("\n%d erreur(s)\n", erreurs);
     return erreurs == 0 ? 0 : 1;

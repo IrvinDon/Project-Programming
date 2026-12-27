@@ -12,3 +12,5 @@ Build/
 __pycache__/
 *.py[cod]
 .nkcode/
+logs/
+logs - copie/

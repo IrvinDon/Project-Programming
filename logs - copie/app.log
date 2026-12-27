@@ -1,0 +1,143 @@
+[2026-12-24 20:29:08.342] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-24 20:29:08.345] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/HP/Projet_Virus
+[2026-12-24 20:29:08.356] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:29:08.623] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:29:10.156] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\src\include\test.cpp
+[2026-12-24 20:29:10.376] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2020.51 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:29:15.702] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 245 image(s) (7345.44 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:29:16.000] [INF] [default] [: in ] -> [jenga] info (embarque) : 28 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-24 20:29:16.952] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-24 20:29:16.954] [INF] [default] [: in ] -> [lsp] compile_commands.json : 2 entree(s)
+[2026-12-24 20:29:16.972] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:29:17.089] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:29:17.268] [INF] [default] [: in ] -> [lsp] 4 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\src\include\test.cpp
+[2026-12-24 20:30:22.386] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2016.62 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-24 20:30:24.717] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-24 20:30:24.718] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.730] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1981 points non nuls
+
+[2026-12-24 20:30:24.755] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-24 20:30:24.757] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.769] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 2048x2048, 2098 points non nuls
+
+[2026-12-24 20:30:24.832] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-24 20:30:24.834] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.850] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1529 points non nuls
+
+[2026-12-24 20:30:24.875] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Medium.ttf(342808o)
+
+[2026-12-24 20:30:24.878] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.890] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1464 points non nuls
+
+[2026-12-24 20:30:24.906] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-24 20:30:24.908] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.921] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1941 points non nuls
+
+[2026-12-24 20:30:24.935] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-24 20:30:24.937] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.950] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1401 points non nuls
+
+[2026-12-24 20:30:24.965] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-24 20:30:24.967] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:24.980] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 1024x1024, 1485 points non nuls
+
+[2026-12-24 20:30:25.280] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-24 20:30:25.282] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:25.302] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 2048x2048, 9078 points non nuls
+
+[2026-12-24 20:30:25.357] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/HP/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-24 20:30:25.359] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:30:25.375] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2152 glyphes rasterises, atlas 2048x2048, 5201 points non nuls
+
+[2026-12-24 20:30:31.017] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.75 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-24 20:30:53.464] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-24 20:30:53.514] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/HP/Projet_Virus
+[2026-12-24 20:31:11.645] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\src\ici_on_les_garde.cpp
+[2026-12-24 20:31:24.416] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(453088o)
+
+[2026-12-24 20:31:24.418] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2514056o)
+
+[2026-12-24 20:31:24.430] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2308 glyphes rasterises, atlas 1024x1024, 1453 points non nuls
+
+[2026-12-24 20:31:35.828] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.33 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:31:46.161] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\include\proie.h
+[2026-12-24 20:31:49.211] [INF] [default] [: in ] -> [lsp] 10 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\src\Proie.cpp
+[2026-12-24 20:32:03.986] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2021.96 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : dialogue de creation
+[2026-12-24 20:32:17.632] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2006.21 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:32:26.427] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 236 image(s) (8565.11 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:33:20.740] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2012.43 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:33:31.188] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2004.25 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-24 20:33:46.010] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2032.77 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:33:53.205] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 275 image(s) (9228.13 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:34:04.966] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 45 image(s) (1524.46 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:34:05.450] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2008.81 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:36:55.094] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 29 image(s) (1025.54 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:37:36.816] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 156 image(s) (5117.88 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:37:46.914] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2017.44 ms : porte(s) O(souris sur popup)+R(saisie reservee) ; popupDepth 1 ; sources ouvertes : question de fermeture
+[2026-12-24 20:38:15.786] [INF] [default] [: in ] -> [hover] 'proie' L2:C10 -> (rien)
+[2026-12-24 20:38:23.240] [INF] [default] [: in ] -> [lsp] 4 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\tests\src\test.cpp
+[2026-12-24 20:38:33.631] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2003.08 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:38:43.119] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 178 image(s) (7913.29 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:39:29.296] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\tests\src\test.cpp
+[2026-12-24 20:39:29.416] [INF] [default] [: in ] -> [lsp] 4 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\tests\src\test.cpp
+[2026-12-24 20:39:30.710] [INF] [default] [: in ] -> [hover] 'include' L2:C1 -> (rien)
+[2026-12-24 20:39:35.691] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\tests\src\test.cpp
+[2026-12-24 20:39:35.794] [INF] [default] [: in ] -> [lsp] 4 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\tests\src\test.cpp
+[2026-12-24 20:40:06.891] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2017.26 ms : porte(s) A(appModal)+O(souris sur popup) ; popupDepth 1 ; sources ouvertes : dialogue de creation
+[2026-12-24 20:40:11.594] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2013.57 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:40:29.210] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2002.95 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:40:40.377] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2042 ms : porte(s) O(souris sur popup)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:40:44.450] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 93 image(s) (4465.85 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:40:59.814] [INF] [default] [: in ] -> [lsp] compile_commands.json : 0 entree(s)
+[2026-12-24 20:40:59.832] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-24 20:40:59.832] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/HP/jeu/Project-Programming
+[2026-12-24 20:40:59.856] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:41:00.352] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:41:05.468] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-24 20:41:05.482] [INF] [default] [: in ] -> [lsp] compile_commands.json : 4 entree(s)
+[2026-12-24 20:41:05.519] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:41:05.712] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:41:09.788] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-24 20:41:42.192] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\jeu\Project-Programming\regles\src\Proie.cpp
+[2026-12-24 20:41:43.035] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\jeu\Project-Programming\regles\include\proie.h
+[2026-12-24 20:41:50.000] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2031.06 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:41:55.468] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 73 image(s) (4309.53 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:42:00.724] [INF] [default] [: in ] -> [lsp] compile_commands.json : 4 entree(s)
+[2026-12-24 20:42:00.777] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:42:00.943] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-24 20:42:01.560] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:42:03.145] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-24 20:42:03.149] [INF] [default] [: in ] -> [lsp] compile_commands.json : 3 entree(s)
+[2026-12-24 20:42:03.181] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:42:03.358] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:42:08.934] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\HP\Projet_Virus\Project-Programming\regles\include\proie.h
+[2026-12-24 20:42:15.834] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2009.01 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:42:21.819] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 137 image(s) (5906.8 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:42:22.241] [INF] [default] [: in ] -> [lsp] compile_commands.json : 3 entree(s)
+[2026-12-24 20:42:22.265] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/HP/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-24 20:42:22.314] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-24 20:42:22.467] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-24 20:42:48.675] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.34 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-24 20:42:51.719] [INF] [default] [NkEditorShell.cpp:227 in NkGelBilanSession] -> [gel] NKCode - IDE (Jenga) : 11 episode(s) signale(s) ; pire masquage continu de la session 2451 image(s) (219033 ms), porte(s) A(appModal)+O(souris sur popup)
+[2026-12-24 20:42:51.720] [INF] [default] [NkEditorShell.cpp:1361 in Run] -> [entree] NKCode - IDE (Jenga) : 5 transition(s) de bouton arrivee(s) entre deux images et rendue(s) a l'image suivante (aucune perdue)
+[2026-12-24 20:42:51.720] [INF] [default] [NkEditorShell.cpp:1368 in Run] -> [repos] NKCode - IDE (Jenga) : 31194 image(s) a pleine cadence, 31698 image(s) de repos en 3797.93 s
+[2026-12-24 20:43:01.479] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-24 20:43:01.548] [INF] [default] [NkDX11Context.cpp:363 in Shutdown] -> [NkDX11] Shutdown OK
+

@@ -20,4 +20,6 @@ public:
     void deplacer(float dx, float dy);
     void recupererSouffle(float quantite);
     void etretouchee();
+    float getSouffleMax() const;
+    void restaurer(float nouveauX, float nouveauY, float nouveauMax, float nouveauSouffle, Camp nouveauCamp);
 };
