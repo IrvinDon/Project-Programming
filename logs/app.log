@@ -1,80 +1,41 @@
-[2026-12-27 23:14:22.900] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
-[2026-12-27 23:14:22.900] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/panama/Desktop/second taff/Project-Programming
-[2026-12-27 23:14:25.234] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
-[2026-12-27 23:14:25.234] [INF] [default] [: in ] -> [jenga] info (embarque) : 25 ligne(s), 3 projet(s), 4 chaine(s) de compilation
-[2026-12-27 23:14:25.515] [INF] [default] [: in ] -> [lsp] compile_commands.json : 6 entree(s)
-[2026-12-27 23:14:25.546] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/panama/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
-[2026-12-27 23:14:25.624] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
-[2026-12-27 23:15:36.248] [INF] [default] [NkEditorShell.cpp:279 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.73 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
-[2026-12-27 23:15:51.562] [WRN] [default] [NkEditorShell.cpp:306 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 91 image(s) (1517.4 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
-[2026-12-27 23:18:51.221] [INF] [default] [NkEditorShell.cpp:279 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2016.17 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
-[2026-12-27 23:19:37.706] [INF] [default] [: in ] -> [hover] 'choix' L2:C66 -> le choix
-[2026-12-27 23:19:42.972] [INF] [default] [: in ] -> [hover] 'diffilculte' L2:C3 -> la diffilculte
-[2026-12-27 23:21:18.889] [INF] [default] [: in ] -> [hover] 'diffilculte' L2:C3 -> la diffilculte
-[2026-12-27 23:21:20.134] [INF] [default] [: in ] -> [hover] 'rencontre' L2:C22 -> je rencontre
-[2026-12-27 23:23:41.719] [INF] [default] [: in ] -> [ac] index projet PRET: 1829 types, 14565 membres, 1954 fonctions
-[2026-12-27 23:23:48.566] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\ecran\src\main.cpp
-[2026-12-27 23:24:15.243] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\cour.h
-[2026-12-27 23:24:16.739] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\partie.h
-[2026-12-27 23:24:19.130] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\proie.h
-[2026-12-27 23:24:22.204] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\sauvegarde.h
-[2026-12-27 23:24:38.893] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\sauvegarde\test_sauvegarde.cpp
-[2026-12-27 23:25:32.689] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/panama/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+[2026-12-30 19:21:52.929] [INF] [default] [NkCanvasApp.cpp:362 in ResoudreBackend] -> [nkcanvasapp] backend par defaut de la plateforme = DirectX 11
+[2026-12-30 19:21:52.955] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-30 19:21:52.955] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-30 19:21:52.956] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x23057188048
+[2026-12-30 19:21:52.956] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-30 19:21:52.973] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
 
-[2026-12-27 23:25:32.705] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+[2026-12-30 19:21:52.973] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x1616
 
-[2026-12-27 23:25:32.736] [INF] [default] [NkFontAtlas.cpp:803 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x1444, 9080 points non nuls
+[2026-12-30 19:21:52.975] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
 
-[2026-12-27 23:25:32.752] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/panama/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+[2026-12-30 19:21:52.976] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
 
-[2026-12-27 23:25:32.752] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+[2026-12-30 19:21:52.976] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-30 19:21:52.976] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
 
-[2026-12-27 23:25:32.783] [INF] [default] [NkFontAtlas.cpp:803 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x872, 5190 points non nuls
+[2026-12-30 19:21:52.977] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-30 19:21:52.995] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-30 19:21:52.995] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-30 19:21:52.995] [INF] [default] [NkCanvasApp.cpp:511 in CreateWindowAndTarget] -> [nkcanvasapp] Le jeu du virus - backend graphique retenu = DirectX 11
+[2026-12-30 19:21:53.029] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DroidSans' chargee : 19.44px
 
-[2026-12-27 23:26:20.335] [INF] [default] [: in ] -> [hover] 'float' -> (mot-cle)
-[2026-12-27 23:26:48.072] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(459180o)
+[2026-12-30 19:21:53.069] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 19.44px
 
-[2026-12-27 23:26:48.088] [INF] [default] [NkFontAtlas.cpp:294 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+[2026-12-30 19:21:53.091] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():884 glyphes rasterises, atlas 1024x1024, 1058 points non nuls
 
-[2026-12-27 23:26:48.134] [INF] [default] [NkFontAtlas.cpp:803 in Build] -> [NkFontAtlas] Build():2302 glyphes rasterises, atlas 1024x628, 1462 points non nuls
+[2026-12-30 19:21:53.122] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DroidSans' chargee : 35.964px
 
-[2026-12-27 23:26:54.713] [INF] [default] [: in ] -> [hover] 'targetoses' L8:C4 -> (rien)
-[2026-12-27 23:29:12.714] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\cour.cpp
-[2026-12-27 23:29:19.465] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\Partie.cpp
-[2026-12-27 23:29:26.072] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\Proie.cpp
-[2026-12-27 23:29:29.526] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\Sauvegarde.cpp
-[2026-12-27 23:34:08.714] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\deplacement.h
-[2026-12-27 23:34:51.210] [INF] [default] [NkEditorShell.cpp:279 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.05 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
-[2026-12-27 23:35:02.254] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:38:50.002] [INF] [default] [: in ] -> [hover] 'cour' -> (commentaire/chaine)
-[2026-12-27 23:38:51.471] [INF] [default] [: in ] -> [hover] 'disque' -> (commentaire/chaine)
-[2026-12-27 23:39:38.737] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:39:38.752] [INF] [default] [: in ] -> [lsp] 3 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:39:52.441] [INF] [default] [: in ] -> [hover] 'const' -> (mot-cle)
-[2026-12-27 23:47:56.348] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:47:56.364] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:42.483] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:42.529] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:49.390] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:55.532] [INF] [default] [: in ] -> [lsp] 3 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:56.064] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:49:58.470] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:50:04.205] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:50:07.182] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:50:08.450] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\include\ReglesDeplacement.h
-[2026-12-27 23:51:26.168] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:32.622] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:35.029] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:38.935] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:39.029] [INF] [default] [: in ] -> [hover] 'requise' L617:C28 -> preexistante requise
-[2026-12-27 23:51:48.577] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:48.593] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\b.cpp
-[2026-12-27 23:51:53.422] [INF] [default] [NkEditorShell.cpp:279 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2014.88 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
-[2026-12-27 23:52:14.068] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:18.479] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:18.525] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:19.260] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:30.772] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:31.991] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:37.257] [INF] [default] [: in ] -> [lsp] 3 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
-[2026-12-27 23:53:41.023] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- C:\Users\panama\Desktop\second taff\Project-Programming\regles\src\ReglesDeplacement.cpp
+[2026-12-30 19:21:53.164] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 35.964px
+
+[2026-12-30 19:21:53.204] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():884 glyphes rasterises, atlas 2048x2048, 3147 points non nuls
+
+[2026-12-30 19:21:53.237] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DroidSans' chargee : 15.1632px
+
+[2026-12-30 19:21:53.278] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15.1632px
+
+[2026-12-30 19:21:53.300] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():884 glyphes rasterises, atlas 1024x1024, 710 points non nuls
+
+[2026-12-30 19:22:11.592] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-30 19:22:11.701] [INF] [default] [NkDX11Context.cpp:363 in Shutdown] -> [NkDX11] Shutdown OK
+

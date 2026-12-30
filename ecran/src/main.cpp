@@ -5,6 +5,7 @@
 #include "cour.h"
 #include "partie.h"
 #include "sauvegarde.h"
+#include <cmath>
 #include <cstdio>
 
 using namespace nkentseu;
@@ -22,9 +23,98 @@ namespace
     constexpr float32 kDureeVictoire  = 60.f;    // secondes a survivre pour gagner
     constexpr const char *kFichier    = "sauvegarde.txt";
 
+    struct Obstacle
+    {
+        float32 x;
+        float32 y;
+        float32 largeur;
+        float32 hauteur;
+    };
+
+    // Passages etroits : la proie peut passer autour/entre, le chasseur est bloque.
+    constexpr Obstacle kObstacles[] = {
+        {300.f, 210.f, 46.f, 120.f},
+        {614.f, 210.f, 46.f, 120.f},
+        {430.f, 70.f, 100.f, 36.f},    // degage de (480, 140)
+        {430.f, 394.f, 100.f, 36.f},
+    };
+
     bool EstChasseur(const Proie &p)
     {
         return p.getCamp() == Camp::Chasseur;
+    }
+
+    bool BloqueChasseur(float32 x, float32 y, float32 rayon)
+    {
+        for (const auto &obs : kObstacles)
+        {
+            const float32 procheX = (x < obs.x) ? obs.x : ((x > obs.x + obs.largeur) ? (obs.x + obs.largeur) : x);
+            const float32 procheY = (y < obs.y) ? obs.y : ((y > obs.y + obs.hauteur) ? (obs.y + obs.hauteur) : y);
+            const float32 dx = x - procheX;
+            const float32 dy = y - procheY;
+            if (dx * dx + dy * dy < rayon * rayon)
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    void ChoisirPasContournement(float32 cx, float32 cy, float32 tx, float32 ty,
+                                float32 vitessePas, float32 &outX, float32 &outY)
+    {
+        outX = 0.f;
+        outY = 0.f;
+
+        const float32 dx = tx - cx;
+        const float32 dy = ty - cy;
+        const float32 dist = std::sqrt(dx * dx + dy * dy);
+        if (dist <= 1e-4f)
+        {
+            return;
+        }
+
+        const float32 pas = (dist < vitessePas) ? dist : vitessePas;
+        const float32 angleBase = std::atan2(dy, dx);
+
+        // Angles de contournement (direct, puis deviation progressive gauche/droite).
+        constexpr float32 kOffsetsRad[] = {
+            0.f,
+            0.5235988f, -0.5235988f,   // +/- 30 deg
+            1.0471976f, -1.0471976f,   // +/- 60 deg
+            1.5707963f, -1.5707963f,   // +/- 90 deg
+            2.0943951f, -2.0943951f    // +/- 120 deg
+        };
+
+        bool trouve = false;
+        float32 meilleurDist2 = 0.f;
+
+        for (float32 offset : kOffsetsRad)
+        {
+            const float32 candX = std::cos(angleBase + offset) * pas;
+            const float32 candY = std::sin(angleBase + offset) * pas;
+            const float32 nx = cx + candX;
+            const float32 ny = cy + candY;
+
+            if (!BloqueChasseur(nx, ny, kRayon))
+            {
+                const float32 rdx = tx - nx;
+                const float32 rdy = ty - ny;
+                const float32 d2 = rdx * rdx + rdy * rdy;
+                if (!trouve || d2 < meilleurDist2)
+                {
+                    trouve = true;
+                    meilleurDist2 = d2;
+                    outX = candX;
+                    outY = candY;
+                }
+                // La direction directe ou quasi directe prioritaire est prise immediatement.
+                if (offset == 0.f)
+                {
+                    return;
+                }
+            }
+        }
     }
 }
 
@@ -106,6 +196,22 @@ protected:
             mProie.recupererSouffle(15.f * dt);
         }
 
+        // 4b. Poursuite automatique du chasseur avec contournement des obstacles.
+        float32 cPasX = 0.f;
+        float32 cPasY = 0.f;
+        ChoisirPasContournement(mChasseur.getX(), mChasseur.getY(),
+                                mProie.getX(), mProie.getY(),
+                                kVitesse * 0.6f * dt, cPasX, cPasY);
+
+        if (cPasX != 0.f || cPasY != 0.f)
+        {
+            mChasseur.deplacer(cPasX, cPasY);
+        }
+        if (mChasseur.getSouffle() <= 0.f)
+        {
+            mChasseur.recupererSouffle(30.f * dt);
+        }
+
         // 5. Contact avec le chasseur : la proie est touchee, la partie s'arrete.
         const float32 ex = mProie.getX() - mChasseur.getX();
         const float32 ey = mProie.getY() - mChasseur.getY();
@@ -119,13 +225,14 @@ protected:
 
     void OnDraw(nkgui::NkGuiDrawList &dl) override
     {
-        const nkgui::NkColor blanc  {240, 240, 240, 255};
-        const nkgui::NkColor gris   {60, 66, 80, 255};
-        const nkgui::NkColor bleu   {80, 160, 240, 255};
-        const nkgui::NkColor rouge  {225, 80, 80, 255};
-        const nkgui::NkColor vert   {90, 200, 120, 255};
-        const nkgui::NkColor ombre  {0, 0, 0, 150};
-        const nkgui::NkColor bordure{240, 200, 80, 255};
+        const nkgui::NkColor blanc      {240, 240, 240, 255};
+        const nkgui::NkColor gris       {60, 66, 80, 255};
+        const nkgui::NkColor bleu       {80, 160, 240, 255};
+        const nkgui::NkColor rouge      {225, 80, 80, 255};
+        const nkgui::NkColor vert       {90, 200, 120, 255};
+        const nkgui::NkColor ombre      {0, 0, 0, 150};
+        const nkgui::NkColor bordure    {240, 200, 80, 255};
+        const nkgui::NkColor obstacleCol{110, 125, 150, 255};
 
         // La zone de jeu : tout ce qui est hors de la cour est assombri, la bordure est jaune.
         const float32 g = mCour.getGauche(), h = mCour.getHaut();
@@ -135,6 +242,13 @@ protected:
         dl.AddRectFilled({0.f, h, g, b - h}, ombre);
         dl.AddRectFilled({d, h, kLargeurCour - d, b - h}, ombre);
         dl.AddRect({g, h, d - g, b - h}, bordure, 3.f);
+
+        // Obstacles (passages etroits : bloquants pour le chasseur).
+        for (const auto &obs : kObstacles)
+        {
+            dl.AddRectFilled({obs.x, obs.y, obs.largeur, obs.hauteur}, obstacleCol);
+            dl.AddRect({obs.x, obs.y, obs.largeur, obs.hauteur}, bordure, 1.5f);
+        }
 
         // Les joueurs.
         dl.AddCircleFilled({mChasseur.getX(), mChasseur.getY()}, kRayon, rouge);

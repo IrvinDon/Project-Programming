@@ -2,6 +2,7 @@
 #include "proie.h"
 #include <fstream>
 #include "sauvegarde.h"
+#include "ReglesDeplacement.h"
 
 static int erreurs = 0;
 
